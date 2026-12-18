@@ -4,21 +4,6 @@
 
 Aeowun is where I share projects, experiments, and tools I've worked on over the years. Nothing too fancy. I enjoy programming, figuring out how things work, and occasionally building something useful along the way.
 
-## Featured Project — Worldkiln
-
-[**Worldkiln**](https://github.com/Aeowun/Worldkiln) is an open-source game engine written primarily in Rust.
-
-Worldkiln includes:
-
-- A visual editor for building game worlds
-- AeoScript, its own scripting language
-- Physics, collision detection, and navigation
-- Character animation and asset importing
-- Multiplayer networking
-- Standalone game packaging
-
-Worldkiln is licensed under **Apache 2.0**.
-
 ## Background
 
 I started programming as a teenager, mostly because I wanted to modify video games. I experimented with C++, Lua, Python, game scripts, and save data.
